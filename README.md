@@ -4,15 +4,12 @@
   <img src="https://komarev.com/ghpvc/?username=mv-isco&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
-### 👨‍💻 About Me
-Hi, I'm Yslam 👋
-Computer Science graduate from UNITEN with an interest in IT support, systems analysis, software quality, and practical application development.
-- 🎓 Bachelor in Computer Science (Cyber Security) (Honours)
-- 💻 Built web applications using JavaScript, Firebase and AI-assisted development tools
-- 🤖 Working with Claude, Claude Code and ChatGPT
-- 🔎 Experience in technical research and troubleshooting
-- 🚀 Interested in Application Support, IT/System Analyst, Technical Support and QA opportunities
-- 📍 Kuala Lumpur, Malaysia
+CS (Cyber Security) graduate based in Kuala Lumpur, open to relocation and remote work.
+
+## What I do
+- Build web applications (JavaScript, HTML/CSS, Firebase)
+- Work with data and databases (SQL, Python, Excel)
+- Troubleshoot, test and document systems
 
 ---
 
